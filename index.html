@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodie Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Foodie Hub 🍔</h1>
+      <p>Delicious Food at Your Doorstep</p>
+    </header>
+
+    <section>
+      <div class="search-container">
+        <input
+          type="text"
+          id="menuSearch"
+          placeholder="Apni pasand ki dish dhoondhein..."
+        />
+      </div>
+      <h2>Menu</h2>
+      <div class="filter-container">
+        <button class="filter-btn" data-type="all">All Dishes</button>
+        <button class="filter-btn" data-type="veg">🟢 Veg Only</button>
+        <button class="filter-btn" data-type="non-veg">🔴 Non-Veg Only</button>
+      </div>
+      <table border="1">
+        <tr>
+          <th>Dish Name</th>
+          <th>Price</th>
+          <th>Type</th>
+          <th>Action</th>
+        </tr>
+
+        <!-- Veg -->
+        <tr>
+          <td>Paneer Butter Masala</td>
+          <td>₹250</td>
+          <td>🟢 Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <tr>
+          <td>Veg Biryani</td>
+          <td>₹180</td>
+          <td>🟢 Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <tr>
+          <td>Masala Dosa</td>
+          <td>₹120</td>
+          <td>🟢 Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <tr>
+          <td>Aloo Paratha</td>
+          <td>₹80</td>
+          <td>🟢 Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <!-- Non-Veg -->
+        <tr>
+          <td>Chicken Biryani</td>
+          <td>₹220</td>
+          <td>🔴 Non-Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <tr>
+          <td>Butter Chicken</td>
+          <td>₹300</td>
+          <td>🔴 Non-Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <tr>
+          <td>Egg Curry</td>
+          <td>₹150</td>
+          <td>🔴 Non-Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+
+        <tr>
+          <td>Chicken Tikka</td>
+          <td>₹280</td>
+          <td>🔴 Non-Veg</td>
+          <td><button>Order Now</button></td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <p>© 2026 Foodie Hub | All Rights Reserved</p>
+      <p>Contact: foodiehub@gmail.com</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
